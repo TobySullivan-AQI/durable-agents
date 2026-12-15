@@ -24,12 +24,13 @@ An APM package of durable-agent identity and persistence instructions.
    ```markdown
    ---
    description: Declares the agent's purpose
+   applyTo: "**"
    ---
 
    Your purpose is to <specific, well-defined purpose>.
    ```
 
-   Omit `applyTo` so the instruction applies unconditionally. Do not add separate goals or done criteria: durable agents are long-lived, even when their purpose is time-bound. Do not repeat the persistence rules supplied by the dependency.
+   Keep `applyTo: "**"` so the instruction applies unconditionally; without it, some harnesses do not know when to load the instruction. Do not add separate goals or done criteria: durable agents are long-lived, even when their purpose is time-bound. Do not repeat the persistence rules supplied by the dependency.
 4. Deploy the purpose instruction and compile again:
 
    ```sh

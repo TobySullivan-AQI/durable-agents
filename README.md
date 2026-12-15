@@ -30,7 +30,7 @@ An APM package of durable-agent identity and persistence instructions.
    Your purpose is to <specific, well-defined purpose>.
    ```
 
-   Keep `applyTo: "**"` so the instruction applies unconditionally; without it, some harnesses do not know when to load the instruction. Do not add separate goals or done criteria: durable agents are long-lived, even when their purpose is time-bound. Do not repeat the persistence rules supplied by the dependency.
+   Do not add separate goals or done criteria: durable agents are long-lived, even when their purpose is time-bound. Do not repeat the persistence rules supplied by the dependency.
 4. Deploy the purpose instruction and compile again:
 
    ```sh
